@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1037031026818",
+    "project_id": "training-app-139f9",
+    "storage_bucket": "training-app-139f9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1037031026818:android:3f81240b16b70e8e61c49b",
+        "android_client_info": {
+          "package_name": "com.example.cs330_projekat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHyDqIapip4ssnCRuRcDTbYbUwWiranyQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
